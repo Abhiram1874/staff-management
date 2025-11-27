@@ -1,137 +1,183 @@
-**PROJECT TITLE
+🛒 ORDER AND PURCHASE MANAGEMENT SYSTEM (C Programming)
+📄 ABSTRACT
 
-STAFF MANAGEMENT SYSTEM**
+The Order and Purchase Management System is a console-based application developed in the C programming language to efficiently manage product orders and purchase records in a small business environment.
 
-ABSTRACT
+It provides essential operations such as adding new orders, viewing all orders, searching for orders, updating existing order details, and deleting unwanted records.
 
-The Staff Management System is a simple console-based application developed in the C programming language. The main objective of this project is to manage staff records efficiently by providing basic operations such as adding staff, displaying all staff details, and updating staff salary.
+The system uses a binary file (orders.dat) to store all order information permanently, ensuring that data is preserved between program executions.
 
-This program uses structures and arrays to store staff information such as Staff ID, Name, Age, Position, and Salary. It supports up to 20 staff entries and uses a menu-driven interface to ensure ease of use.
+This project demonstrates the use of structures, file handling, loops, conditional statements, and modular programming concepts in C. It is ideal for academic coursework, practical learning, and beginner-level system development.
 
-This project demonstrates key C concepts including structures, arrays, loops, conditionals, and functions. It is suitable for beginners who want to develop practical and real-world applications using C programming.
+✨ FEATURES
+🔧 Core Functionalities
 
-FUNCTIONAL REQUIREMENTS
-1. Add Staff
+➕ Add new order or purchase records (Order ID, Product Name, Quantity, Price, Customer Name)
 
-Allows the user to add a new staff member.
+📋 Display all stored orders in a well-formatted table
 
-Input required:
+🔍 Search for a specific order by Order ID
 
-Staff ID
+✏️ Update existing order details
 
-Staff Name
+❌ Delete order or purchase records
 
-Age
+💾 Persistent data storage using binary file (orders.dat)
 
-Position
+🖥️ Simple, menu-driven terminal interface
 
-Salary
+👨‍💻 Beginner-friendly modular structure
 
-Stores the staff details in the staff array.
+⚙️ Automatically creates the data file if missing
 
-2. Display All Staff
+⚠️ Basic input checking and error handling
 
-Displays the complete list of staff in the system.
+🛠️ TECHNICAL REQUIREMENTS
+🖥️ System Requirements
 
-Shows:
+Operating System: Windows / Linux / macOS
 
-Staff ID
+Command Prompt / Terminal
 
-Name
+Minimum 4 MB RAM
 
-Age
+Few KB disk space for orders.dat
 
-Position
+💾 Software Requirements
 
-Salary
+C Compiler: GCC / MinGW / Clang / MSVC
 
-3. Update Staff Salary
+Editor/IDE: VS Code, Dev-C++, Code::Blocks, Turbo C, etc.
 
-User enters an existing Staff ID.
-The program searches for the record.
+(Optional) Make utility if using Makefile
 
-If found:
+💻 Programming Requirements
 
-Asks for the new salary
+Language: C
 
-Updates the salary
+Standards: C89 / C99 / C11
 
-If not found:
+Header Files:
 
-Displays “Staff not found.”
+stdio.h
 
-4. Exit Program
+stdlib.h
 
-Safely closes the application.
+string.h
 
-PROJECT FEATURES
-Structured Data Storage
+📁 File Handling
 
-Uses struct staff to store staff attributes.
+Binary file storage: orders.dat
 
-Fixed Database Size
+Requires read/write permissions
 
-Stores up to 20 staff members
-(configurable via #define MAX 20).
+File auto-created if not present
 
-Menu-Driven Interface
+Fast and safe record updates
 
-User-friendly operation with numeric menu options.
+📌 FUNCTIONAL REQUIREMENTS
+🖥️ User Interface
 
-Input Validation
+Console/terminal based
 
-Displays appropriate error messages for:
+Clean and easy-to-use menu
 
-Full database
+Validates essential inputs
 
-No records available
+🛒 Order & Purchase Operations
+➕ Add Order
 
-Invalid Staff ID
+Enter:
 
-Modular Programming
+Order ID
 
-Clean and structured code using functions:
+Product Name
 
-addStaff()
+Quantity
 
-displayStaff()
+Price
 
-updateSalary()
+Customer Name
 
-SCREENSHOTS OF OUTPUT (TEXT SIMULATION)
+Stored in binary file
 
-(Console-simulated examples)
+📋 Display All Orders
 
-Screenshot 1: Main Menu
-======= STAFF MANAGEMENT SYSTEM =======
-1. Add Staff
-2. Display All Staff
-3. Update Staff Salary
-4. Exit
-Enter your choice:
+Shows all orders in a clear, formatted table
 
-Screenshot 2: Adding Staff
-Enter Staff ID: 101
-Enter Name: Ramesh
-Enter Age: 29
-Enter Position: Manager
-Enter Salary: 35000
-Staff added successfully!
+🔍 Search Order
 
-Screenshot 3: Displaying Staff Records
-ID     Name       Age   Position     Salary
-101    Ramesh     29    Manager      35000
-102    Sita       25    Cashier      20000
+Search using Order ID
 
-Screenshot 4: Updating Salary
-Enter Staff ID to update: 102
-Enter new salary: 25000
-Salary updated successfully!
+Displays order details if found
 
-Screenshot 5: Staff Not Found
-Enter Staff ID to update: 555
-Staff not found.
+✏️ Update Order
 
-Screenshot 6: Exit Program
-Exiting Staff Management System...
-Thank you!
+Modify:
+
+Product Name
+
+Quantity
+
+Price
+
+Customer Name
+
+❌ Delete Order
+
+Deletes order permanently using temporary file handling
+
+🔧 DATA MANAGEMENT
+
+Stores records in binary format → fast and secure
+
+Safe handling of updates and deletions
+
+Manages missing or empty file gracefully
+
+🔄 PROGRAM FLOW
+
+Menu runs continuously in a loop
+
+Displays success/error messages
+
+Includes Exit option
+
+Simple operation navigation
+
+▶️ RUNNING THE PROGRAM
+1️⃣ Compile
+gcc orders.c -o orders
+
+2️⃣ Run the Program
+
+Linux / macOS
+
+./orders
+
+
+Windows
+
+orders.exe
+
+3️⃣ Data File
+
+Auto-created as orders.dat
+
+Stores all records in binary format
+
+📸 Screenshots (Optional)
+
+Main Menu
+<img width="383" height="122" alt="Screenshot 2025-11-27 234405" src="https://github.com/user-attachments/assets/8bc46630-652b-41d5-9d5e-4cb08483d958" />
+
+Add shipment
+<img width="529" height="227" alt="Screenshot 2025-11-27 232547" src="https://github.com/user-attachments/assets/b43d9363-badb-471d-b1e1-c05f62738af8" />
+
+
+Track shipment
+<img width="438" height="268" alt="Screenshot 2025-11-27 232626" src="https://github.com/user-attachments/assets/9a602388-5d64-46a1-b364-3382bf236e39" />
+
+
+Exit
+<img width="462" height="148" alt="Screenshot 2025-11-27 232642" src="https://github.com/user-attachments/assets/83b40c43-10f8-43e7-a42e-b98abd6e703c" />
