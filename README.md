@@ -10,7 +10,7 @@ The system uses a binary file (orders.dat) to store all order information perman
 This project demonstrates the use of structures, file handling, loops, conditional statements, and modular programming concepts in C. It is ideal for academic coursework, practical learning, and beginner-level system development.
 
 ✨ FEATURES
-🔧 Core Functionalities
+  Core Functionalities
 
 ➕ Add new order or purchase records (Order ID, Product Name, Quantity, Price, Customer Name)
 
@@ -171,13 +171,14 @@ Stores all records in binary format
 Main Menu
 <img width="383" height="122" alt="Screenshot 2025-11-27 234405" src="https://github.com/user-attachments/assets/8bc46630-652b-41d5-9d5e-4cb08483d958" />
 
-Add shipment
+
 <img width="529" height="227" alt="Screenshot 2025-11-27 232547" src="https://github.com/user-attachments/assets/b43d9363-badb-471d-b1e1-c05f62738af8" />
 
 
-Track shipment
+
 <img width="438" height="268" alt="Screenshot 2025-11-27 232626" src="https://github.com/user-attachments/assets/9a602388-5d64-46a1-b364-3382bf236e39" />
 
 
 Exit
 <img width="462" height="148" alt="Screenshot 2025-11-27 232642" src="https://github.com/user-attachments/assets/83b40c43-10f8-43e7-a42e-b98abd6e703c" />
+
